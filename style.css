@@ -1,0 +1,40 @@
+body {
+	background-color: #3f2c2c;
+	text-align: center;
+	margin: 0; /* Ta bort eventuell default marginal */
+	height: 100vh; /* Fyll hela höjden av viewporten */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+h1 {
+	color: #ddc739;
+	text-align: center;
+	font-size: 100px;
+}
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 20px; /* Avstånd mellan elementen */
+	height: auto; /* Anpassa höjden efter innehållet*/
+}
+.vip-row {
+	display: flex;
+	align-items: center;
+	gap: 10px; /* Avstånd mellan checkboxen och texten */
+}
+input[type="checkbox"] {
+	transform: scale(2); /* Gör checkboxen större */
+	margin: 0 10px; /* Avstånd mellan checkboxen och texten */
+}
+
+label,
+input[type="number"],
+button {
+	font-size: 1.5em; /* Gör texten större */
+	padding: 15px 25px; /* Lite större klickyta */
+	margin: 10px; /* Avstånd mellan elementen */
+}
