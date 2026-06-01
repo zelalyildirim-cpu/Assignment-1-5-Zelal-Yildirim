@@ -4,33 +4,19 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Tillfälle 2</title>
-		<script src="script/script.js"></script>
+		<script src="script/script.js"defer></script>
+		<link rel="stylesheet" href="style/style.css" />
 	</head>
 	<body>
-		<h1>Moriskan Paviljongen</h1>
-		<label for="vip">VIP:</label>
-		<input type="checkbox" id="VIP" />
-		<br />
-		<label for="age">Ålder:</label>
-		<input type="number" id="age" />
-		<br />
-		<button
-		onclick=" 
-		let VIP = document.getElementById('VIP').checked
-
-		if (VIP) {
-			document.getElementById('age').disabled  = true
-			console.log(
-				'Yes du är VIP, du har tillgång till alla områden och behöver inte ange din ålder!'
-			)
-		} else if (age >=18){
-			console.log('Du är vuxen, välkommen in!')
-		} else {
-			console.log('Du är inte VIP och du är under 18 år, inträde nekas.')
-		}
-		"
-		>
-		<button onclick="checkAge()">
-			Check my age
+		<div class="container">
+			<h1>Moriskan Paviljongen</h1>
+			<div class="vip-row">
+				<label for="vip">VIP:</label>
+				<input type="checkbox" id="vip" />
+			</div>
+			<label for="age">Age:</label>
+			<input type="number" id="age" />
+			<button id="enterBtn">Enter Moriska Paviljongen</button>
+		</div>
 	</body>
 </html>
